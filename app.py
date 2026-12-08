@@ -15,8 +15,9 @@ api_key = os.getenv("GOOGLE_API_KEY") or ui.text_input(
 )
 
 if not api_key:
-  ui.warning("Devam etmek için lütfen Google Gemini API anahtarınızı girin.")
-  ui.stop()
+    ui.warning("Devam etmek için lütfen Google Gemini API anahtarınızı girin.")
+    ui.caption("🔑 Ücretsiz API anahtarınızı [Google AI Studio](https://aistudio.google.com/app/apikey) üzerinden alabilirsiniz.")
+    ui.stop()
 
 os.environ["GOOGLE_API_KEY"] = api_key
 
